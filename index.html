@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fresh Harvest Vegetable Market</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f8fff8; }
+        header { background: #2e8b57; color: white; padding: 20px; text-align: center; }
+        nav { background: #1f5d3a; display: flex; justify-content: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        section { padding: 40px; }
+        h2 { color: #2e8b57; }
+        .container { display: flex; flex-wrap: wrap; justify-content: center; }
+        .card { background: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin: 15px; width: 250px; text-align: center; transition: transform 0.2s; }
+        .card:hover { transform: scale(1.05); }
+        .card img { width: 100%; border-radius: 8px 8px 0 0; height: 150px; object-fit: cover; }
+        .card h3 { margin: 10px 0; color: #2e8b57; }
+        .card p { margin: 5px 0; color: #555; }
+        table { width: 90%; margin: 20px auto; border-collapse: collapse; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background-color: #4CAF50; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        form { display: flex; flex-direction: column; width: 60%; margin: auto; }
+        input, textarea { margin: 10px 0; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        button { background: #2e8b57; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #1f5d3a; }
+        footer { background: #2e8b57; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌽 Fresh Harvest Vegetable Market</h1>
+        <p>Location: Teachers Colony,Pargi,vokarabad district Telangana, India</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#chart">Vegetable Chart</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to Fresh Harvest!</h2>
+        <p>We are your trusted neighborhood vegetable market, bringing farm‑fresh produce directly to your table. 
+           Our mission is to provide healthy, affordable, and seasonal vegetables to every household.</p>
+        <p>Explore our products, check our vegetable chart for nutrition info, and contact us for bulk orders.</p>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="container">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3DRPxLp5XH4U1fUPLQwkWQn7fUd368gb2lUCx9qEKuUb5LhktbVpEcMTg_3EP_rx99pWkU_cdJ_ZETZlfswgCjwu5DhipxhHqNXYkPJ0&s=10" alt="Tomato">
+                <h3>Tomato</h3>
+                <p>₹30 per kg</p>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3S9oT8ZNmCw8-vJBl_7XGANine8CxDBe9ZbIAfq22rrfn5HoScWNn44_9O7cMkt1H6uByIKi535kaZduLVyw2ph6fwMKerhjC_aqvL2Zp&s=10" alt="Potato">
+                <h3>Potato</h3>
+                <p>₹25 per kg</p>
+            </div>
+            <div class="card">
+                <img src="data:image/jpeg;base64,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" alt="Carrot">
+                <h3>Carrot</h3>
+                <p>₹40 per kg</p>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5oFxYd_S5upYyf8EJmuxUVa-eRxSAr1r19mnV2IyYSTSNADODo-mV9RKo3rERDZHDSeS1RDy8zSfRMDPbL8FnEUiCbUCehXf4D31WAQ2Erw&s=10" alt="Onion">
+                <h3>Onion</h3>
+                <p>₹35 per kg</p>
+            </div>
+            <div class="card">
+                <img src="https://gayatristore.co.uk/cdn/shop/files/Gayatri_Image_-_Fresh_Produce_5_0dd169a8-5c3b-4124-a130-caf2117ee8c3.png?v=1765653096&width=1214" alt="Spinach">
+                <h3>kothimara</h3>
+                <p>₹20 per bunch</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chart Section -->
+    <section id="chart">
+        <h2>Vegetable Chart</h2>
+        <table>
+            <tr>
+                <th>Vegetable</th>
+                <th>Price (per kg)</th>
+                <th>Season</th>
+                <th>Nutrition</th>
+            </tr>
+            <tr><td>Tomato</td><td>₹30</td><td>Summer</td><td>Vitamin C</td></tr>
+            <tr><td>Potato</td><td>₹25</td><td>All Year</td><td>Carbohydrates</td></tr>
+            <tr><td>Carrot</td><td>₹40</td><td>Winter</td><td>Vitamin A</td></tr>
+            <tr><td>Onion</td><td>₹35</td><td>All Year</td><td>Boosts Immunity</td></tr>
+            <tr><td>Spinach</td><td>₹20</td><td>Winter</td><td>Iron & Calcium</td></tr>
+        </table>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Fresh Harvest Market was founded with the vision of connecting local farmers to families in Peerancheru. 
+           We believe in sustainable farming and delivering vegetables that are fresh, nutritious, and chemical‑free.</p>
+        <p><strong>Address:</strong><br>
+           Fresh Harvest Vegetable Market<br>
+           Peerancheru Main Road,<br>
+           Telangana, India<br>
+           PIN: 500091</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Email:</strong> info@freshharvest.com</p>
+        <p><strong>Address:</strong> Peerancheru, Telangana, India</p>
+
+        <form>
+            <label>Your Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+            
+            <label>Your Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+            
+            <label>Message:</label>
+            <textarea rows="5" placeholder="Write your message here..." required></textarea>
+            
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Fresh Harvest Market | Eat Healthy, Live Fresh</p>
+    </footer>
+</body>
+</html>
